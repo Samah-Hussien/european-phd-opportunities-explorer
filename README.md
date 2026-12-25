@@ -144,3 +144,8 @@ GitHub: [@Samah-Hussien](https://github.com/Samah-Hussien)
 ---
 
 **Independent research. Structured information. Better exploration.**
+
+## Related Projects
+
+- [European Life Sciences Directory](https://github.com/Samah-Hussien/european-life-sciences-directory)
+
